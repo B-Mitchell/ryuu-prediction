@@ -20664,11 +20664,14 @@
     "over_2_5_prob": 0.8606216670444096,
     "btts_yes_prob": 0.7821382817096372,
     "created_at": "2026-12-03T10:07:11.248096+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564773,
@@ -20690,11 +20693,14 @@
     "over_2_5_prob": 0.7351932968645776,
     "btts_yes_prob": 0.3488565422624382,
     "created_at": "2026-12-03T10:07:26.394433+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      4,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565875,
@@ -20745,11 +20751,14 @@
     "over_2_5_prob": 0.8759492608819471,
     "btts_yes_prob": 0.6813383373373855,
     "created_at": "2026-12-03T10:07:56.589382+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": true
   },
   {
     "fixture_id": 565879,
@@ -20858,11 +20867,14 @@
     "over_2_5_prob": 0.5162207325596644,
     "btts_yes_prob": 0.5590569059079898,
     "created_at": "2026-12-03T10:08:57.192201+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558507,
@@ -21087,11 +21099,14 @@
     "over_2_5_prob": 0.8295829584178902,
     "btts_yes_prob": 0.5925487316121681,
     "created_at": "2026-12-03T10:10:58.531400+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560675,
@@ -21191,11 +21206,14 @@
     "over_2_5_prob": 0.1419230971084656,
     "btts_yes_prob": 0.21742084634358735,
     "created_at": "2026-12-04T16:49:50.610892+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564775,
@@ -21347,11 +21365,14 @@
     "over_2_5_prob": 0.23680480990512678,
     "btts_yes_prob": 0.30557452516296435,
     "created_at": "2026-12-04T16:53:06.007880+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      2
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558504,
@@ -21581,6 +21602,240 @@
     "over_2_5_prob": 0.7785466588549709,
     "btts_yes_prob": 0.7244491283430191,
     "created_at": "2026-12-05T00:24:24.724787+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575413,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "Villarreal CF",
+    "away_name": "Sabah FK",
+    "utc_date": "2026-12-08T17:45:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Villarreal Win",
+    "pick_prob": 0.8359939011054913,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.2,
+    "predicted_score": [
+      3,
+      0
+    ],
+    "over_2_5_prob": 0.6946584090823602,
+    "btts_yes_prob": 0.4475810173603347,
+    "created_at": "2026-12-06T16:57:52.332737+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575414,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "Viking FK",
+    "away_name": "Feyenoord Rotterdam",
+    "utc_date": "2026-12-08T17:45:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Viking Win",
+    "pick_prob": 0.6869747807736732,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.46,
+    "predicted_score": [
+      3,
+      2
+    ],
+    "over_2_5_prob": 0.933113732861362,
+    "btts_yes_prob": 0.8565991161311958,
+    "created_at": "2026-12-06T16:58:07.617967+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575415,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "FC Barcelona",
+    "away_name": "Manchester City FC",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Barcelona Win",
+    "pick_prob": 0.8152654481985941,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.23,
+    "predicted_score": [
+      3,
+      1
+    ],
+    "over_2_5_prob": 0.8843287407078791,
+    "btts_yes_prob": 0.710437031185238,
+    "created_at": "2026-12-06T16:58:23.349005+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575416,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "Aston Villa FC",
+    "away_name": "Paris Saint-Germain FC",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "PSG Win",
+    "pick_prob": 0.7728092350735566,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.29,
+    "predicted_score": [
+      0,
+      3
+    ],
+    "over_2_5_prob": 0.7653681956347903,
+    "btts_yes_prob": 0.6070117956339162,
+    "created_at": "2026-12-06T16:58:38.602053+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575417,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "FC Bayern M\u00fcnchen",
+    "away_name": "SK Slavia Praha",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Bayern Munich Win",
+    "pick_prob": 0.8700727575063513,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.15,
+    "predicted_score": [
+      3,
+      0
+    ],
+    "over_2_5_prob": 0.7934781793330568,
+    "btts_yes_prob": 0.5092875931273053,
+    "created_at": "2026-12-06T16:58:53.893266+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575418,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "SSC Napoli",
+    "away_name": "Club Brugge KV",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "Club Brugge Win",
+    "pick_prob": 0.48764013893738356,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.05,
+    "predicted_score": [
+      2,
+      2
+    ],
+    "over_2_5_prob": 0.8992042728297219,
+    "btts_yes_prob": 0.8647025949078517,
+    "created_at": "2026-12-06T16:59:09.078450+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575419,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "AS Roma",
+    "away_name": "Sporting Clube de Portugal",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Roma Win",
+    "pick_prob": 0.652777941803711,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.53,
+    "predicted_score": [
+      1,
+      0
+    ],
+    "over_2_5_prob": 0.36659858038039417,
+    "btts_yes_prob": 0.3266939904707524,
+    "created_at": "2026-12-06T16:59:24.236739+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575420,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "Manchester United FC",
+    "away_name": "RB Leipzig",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "Leipzig Win",
+    "pick_prob": 0.47725613873075395,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.1,
+    "predicted_score": [
+      3,
+      3
+    ],
+    "over_2_5_prob": 0.9748201526514008,
+    "btts_yes_prob": 0.9473053026817816,
+    "created_at": "2026-12-06T16:59:39.795689+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 575421,
+    "competition": "Champions League",
+    "competition_code": "CL",
+    "home_name": "PAE AEK",
+    "away_name": "Galatasaray SK",
+    "utc_date": "2026-12-08T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "PAE AEK Win",
+    "pick_prob": 0.48905930130907155,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.04,
+    "predicted_score": [
+      2,
+      2
+    ],
+    "over_2_5_prob": 0.8899381540810538,
+    "btts_yes_prob": 0.8559102769904038,
+    "created_at": "2026-12-06T16:59:55.015372+00:00",
     "status": "PENDING",
     "actual_score": null,
     "actual_outcome": null,
