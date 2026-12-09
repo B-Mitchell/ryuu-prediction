@@ -21679,11 +21679,14 @@
     "over_2_5_prob": 0.6946584090823602,
     "btts_yes_prob": 0.4475810173603347,
     "created_at": "2026-12-06T16:57:52.332737+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      4,
+      2
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575414,
@@ -21705,11 +21708,14 @@
     "over_2_5_prob": 0.933113732861362,
     "btts_yes_prob": 0.8565991161311958,
     "created_at": "2026-12-06T16:58:07.617967+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      2
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": true
   },
   {
     "fixture_id": 575415,
@@ -21731,11 +21737,14 @@
     "over_2_5_prob": 0.8843287407078791,
     "btts_yes_prob": 0.710437031185238,
     "created_at": "2026-12-06T16:58:23.349005+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575416,
@@ -21757,11 +21766,14 @@
     "over_2_5_prob": 0.7653681956347903,
     "btts_yes_prob": 0.6070117956339162,
     "created_at": "2026-12-06T16:58:38.602053+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      1
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575417,
@@ -21783,11 +21795,14 @@
     "over_2_5_prob": 0.7934781793330568,
     "btts_yes_prob": 0.5092875931273053,
     "created_at": "2026-12-06T16:58:53.893266+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      5
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575418,
@@ -21809,11 +21824,14 @@
     "over_2_5_prob": 0.8992042728297219,
     "btts_yes_prob": 0.8647025949078517,
     "created_at": "2026-12-06T16:59:09.078450+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575419,
@@ -21835,11 +21853,14 @@
     "over_2_5_prob": 0.36659858038039417,
     "btts_yes_prob": 0.3266939904707524,
     "created_at": "2026-12-06T16:59:24.236739+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575420,
@@ -21861,11 +21882,14 @@
     "over_2_5_prob": 0.9748201526514008,
     "btts_yes_prob": 0.9473053026817816,
     "created_at": "2026-12-06T16:59:39.795689+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      1
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575421,
@@ -21887,11 +21911,14 @@
     "over_2_5_prob": 0.8899381540810538,
     "btts_yes_prob": 0.8559102769904038,
     "created_at": "2026-12-06T16:59:55.015372+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      3
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 575422,
@@ -22121,6 +22148,110 @@
     "over_2_5_prob": 0.3551457595926055,
     "btts_yes_prob": 0.44002128072075986,
     "created_at": "2026-12-07T21:42:26.398501+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 564783,
+    "competition": "La Liga",
+    "competition_code": "PD",
+    "home_name": "Elche CF",
+    "away_name": "Sevilla FC",
+    "utc_date": "2026-12-11T20:00:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "Sevilla Win",
+    "pick_prob": 0.649218747485772,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.54,
+    "predicted_score": [
+      1,
+      2
+    ],
+    "over_2_5_prob": 0.7946946272561056,
+    "btts_yes_prob": 0.723937534999796,
+    "created_at": "2026-12-09T03:03:38.643155+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 565888,
+    "competition": "Bundesliga",
+    "competition_code": "BL1",
+    "home_name": "Hamburger SV",
+    "away_name": "FC Schalke 04",
+    "utc_date": "2026-12-11T19:30:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Hamburger Win",
+    "pick_prob": 0.8566221843719207,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.17,
+    "predicted_score": [
+      2,
+      0
+    ],
+    "over_2_5_prob": 0.5685127702071234,
+    "btts_yes_prob": 0.2720928841141487,
+    "created_at": "2026-12-09T03:03:54.072115+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 558491,
+    "competition": "Serie A",
+    "competition_code": "SA",
+    "home_name": "Udinese Calcio",
+    "away_name": "Frosinone Calcio",
+    "utc_date": "2026-12-11T19:45:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "Frosinone Calcio Win",
+    "pick_prob": 0.4706290161041964,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.12,
+    "predicted_score": [
+      1,
+      1
+    ],
+    "over_2_5_prob": 0.7135177286878849,
+    "btts_yes_prob": 0.7110454969580743,
+    "created_at": "2026-12-09T03:04:09.515506+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 559602,
+    "competition": "Ligue 1",
+    "competition_code": "FL1",
+    "home_name": "AJ Auxerre",
+    "away_name": "Toulouse FC",
+    "utc_date": "2026-12-11T19:45:00Z",
+    "predicted_pick": "AWAY_WIN",
+    "pick_name": "Toulouse Win",
+    "pick_prob": 0.4693802201671018,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.13,
+    "predicted_score": [
+      0,
+      1
+    ],
+    "over_2_5_prob": 0.3094604187831326,
+    "btts_yes_prob": 0.3762154051855939,
+    "created_at": "2026-12-09T03:04:24.838764+00:00",
     "status": "PENDING",
     "actual_score": null,
     "actual_outcome": null,
