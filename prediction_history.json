@@ -22259,11 +22259,14 @@
     "over_2_5_prob": 0.7135177286878849,
     "btts_yes_prob": 0.7110454969580743,
     "created_at": "2026-12-09T03:04:09.515506+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      3
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559602,
@@ -22314,11 +22317,14 @@
     "over_2_5_prob": 0.4805186721252336,
     "btts_yes_prob": 0.5399778457460809,
     "created_at": "2026-12-10T07:15:16.514016+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      3
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560690,
@@ -22340,11 +22346,14 @@
     "over_2_5_prob": 0.44223034767338615,
     "btts_yes_prob": 0.39870039191680917,
     "created_at": "2026-12-10T07:15:31.718422+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560691,
@@ -22392,11 +22401,14 @@
     "over_2_5_prob": 0.4223898176837624,
     "btts_yes_prob": 0.43422544343845687,
     "created_at": "2026-12-10T07:16:02.024340+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      3
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564782,
@@ -22418,11 +22430,14 @@
     "over_2_5_prob": 0.6480023654683709,
     "btts_yes_prob": 0.6380944051123725,
     "created_at": "2026-12-10T07:16:17.440410+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      3
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564784,
@@ -22444,11 +22459,14 @@
     "over_2_5_prob": 0.3447051774459228,
     "btts_yes_prob": 0.43105776985776467,
     "created_at": "2026-12-10T07:16:32.168579+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564779,
@@ -22522,11 +22540,14 @@
     "over_2_5_prob": 0.7780850974446248,
     "btts_yes_prob": 0.2556747704011748,
     "created_at": "2026-12-10T07:17:17.399109+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      4
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565886,
@@ -22574,11 +22595,14 @@
     "over_2_5_prob": 0.8592316890549402,
     "btts_yes_prob": 0.8081740840458832,
     "created_at": "2026-12-10T07:17:47.178946+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      4,
+      2
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565890,
@@ -22600,11 +22624,14 @@
     "over_2_5_prob": 0.5874157119573752,
     "btts_yes_prob": 0.5848421787828434,
     "created_at": "2026-12-10T07:18:02.202050+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      4,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565892,
@@ -22626,11 +22653,14 @@
     "over_2_5_prob": 0.5275337134179948,
     "btts_yes_prob": 0.5767665898007586,
     "created_at": "2026-12-10T07:18:17.517022+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      2
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558494,
@@ -22652,11 +22682,14 @@
     "over_2_5_prob": 0.10791988790021313,
     "btts_yes_prob": 0.15544293099816095,
     "created_at": "2026-12-10T07:18:32.578014+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": true
   },
   {
     "fixture_id": 558492,
@@ -22678,11 +22711,14 @@
     "over_2_5_prob": 0.5095307254613197,
     "btts_yes_prob": 0.557432621139515,
     "created_at": "2026-12-10T07:18:47.477271+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      1
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558490,
@@ -22704,11 +22740,14 @@
     "over_2_5_prob": 0.16301953634407146,
     "btts_yes_prob": 0.17982982251914623,
     "created_at": "2026-12-10T07:19:02.633333+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559596,
@@ -22730,11 +22769,14 @@
     "over_2_5_prob": 0.28864630216476805,
     "btts_yes_prob": 0.21271468904339302,
     "created_at": "2026-12-10T07:19:17.835723+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559595,
@@ -22756,11 +22798,14 @@
     "over_2_5_prob": 0.9293115420022501,
     "btts_yes_prob": 0.8466713404920932,
     "created_at": "2026-12-10T07:19:33.247125+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      2
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559597,
@@ -22782,11 +22827,14 @@
     "over_2_5_prob": 0.8005066975397848,
     "btts_yes_prob": 0.7788131150191764,
     "created_at": "2026-12-10T07:19:48.254232+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559598,
@@ -22808,11 +22856,14 @@
     "over_2_5_prob": 0.5178125647303865,
     "btts_yes_prob": 0.2417423916937545,
     "created_at": "2026-12-10T07:20:03.407098+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      1
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 559599,
@@ -22834,11 +22885,14 @@
     "over_2_5_prob": 0.513123661387187,
     "btts_yes_prob": 0.45059155351562735,
     "created_at": "2026-12-10T07:20:18.450660+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560682,
