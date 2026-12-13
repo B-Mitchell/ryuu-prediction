@@ -22204,11 +22204,14 @@
     "over_2_5_prob": 0.7946946272561056,
     "btts_yes_prob": 0.723937534999796,
     "created_at": "2026-12-09T03:03:38.643155+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565888,
@@ -22375,11 +22378,14 @@
     "over_2_5_prob": 0.3831930538800835,
     "btts_yes_prob": 0.44073297439763337,
     "created_at": "2026-12-10T07:15:46.906934+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      2
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560689,
@@ -22488,11 +22494,14 @@
     "over_2_5_prob": 0.8808024072810233,
     "btts_yes_prob": 0.6983319069246446,
     "created_at": "2026-12-10T07:16:47.675650+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      6
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 564785,
@@ -22514,11 +22523,14 @@
     "over_2_5_prob": 0.32873144430902823,
     "btts_yes_prob": 0.33820686768706065,
     "created_at": "2026-12-10T07:17:02.545080+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      1
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 565884,
