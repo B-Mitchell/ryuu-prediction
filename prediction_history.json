@@ -23596,11 +23596,14 @@
     "over_2_5_prob": 0.7402490120670473,
     "btts_yes_prob": 0.7386072009910476,
     "created_at": "2026-12-16T03:38:00.182898+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      0
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558482,
@@ -23651,11 +23654,14 @@
     "over_2_5_prob": 0.8074226182946959,
     "btts_yes_prob": 0.6169596434558274,
     "created_at": "2026-12-16T03:38:30.002314+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      1,
+      5
+    ],
+    "actual_outcome": "AWAY_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560695,
@@ -24535,6 +24541,58 @@
     "over_2_5_prob": 0.9434944128766491,
     "btts_yes_prob": 0.8929335215469512,
     "created_at": "2026-12-18T14:55:12.141499+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 560701,
+    "competition": "Premier League",
+    "competition_code": "PL",
+    "home_name": "Chelsea FC",
+    "away_name": "Aston Villa FC",
+    "utc_date": "2026-12-21T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Chelsea Win",
+    "pick_prob": 0.48927112815764656,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.04,
+    "predicted_score": [
+      2,
+      2
+    ],
+    "over_2_5_prob": 0.8931937620272473,
+    "btts_yes_prob": 0.8589046804900495,
+    "created_at": "2026-12-19T13:59:19.883242+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 564788,
+    "competition": "La Liga",
+    "competition_code": "PD",
+    "home_name": "Athletic Club",
+    "away_name": "Real Betis Balompi\u00e9",
+    "utc_date": "2026-12-21T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Athletic Bilbao Win",
+    "pick_prob": 0.4843900950040654,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.06,
+    "predicted_score": [
+      1,
+      1
+    ],
+    "over_2_5_prob": 0.562966240399113,
+    "btts_yes_prob": 0.5885900437787228,
+    "created_at": "2026-12-19T13:59:35.275913+00:00",
     "status": "PENDING",
     "actual_score": null,
     "actual_outcome": null,
