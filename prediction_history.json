@@ -25075,11 +25075,14 @@
     "over_2_5_prob": 0.6437223775876296,
     "btts_yes_prob": 0.6635027674441482,
     "created_at": "2026-12-27T15:15:34.881017+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      0,
+      0
+    ],
+    "actual_outcome": "DRAW",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560712,
@@ -25257,6 +25260,32 @@
     "over_2_5_prob": 0.6671319809364084,
     "btts_yes_prob": 0.606076908037732,
     "created_at": "2026-12-28T18:52:35.155151+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 560724,
+    "competition": "Premier League",
+    "competition_code": "PL",
+    "home_name": "Leeds United FC",
+    "away_name": "Everton FC",
+    "utc_date": "2027-01-01T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Leeds United Win",
+    "pick_prob": 0.9192018637524079,
+    "confidence_level": "High",
+    "stake_units": "3/3 Units",
+    "fair_odds": 1.09,
+    "predicted_score": [
+      3,
+      0
+    ],
+    "over_2_5_prob": 0.6887255585469626,
+    "btts_yes_prob": 0.25231081996619775,
+    "created_at": "2026-12-30T15:57:00.912922+00:00",
     "status": "PENDING",
     "actual_score": null,
     "actual_outcome": null,
