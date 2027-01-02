@@ -25307,11 +25307,14 @@
     "over_2_5_prob": 0.6887255585469626,
     "btts_yes_prob": 0.25231081996619775,
     "created_at": "2026-12-30T15:57:00.912922+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      3,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": true,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 560730,
@@ -25619,11 +25622,14 @@
     "over_2_5_prob": 0.046470392533450484,
     "btts_yes_prob": 0.11392031154846559,
     "created_at": "2026-12-31T16:15:54.741010+00:00",
-    "status": "PENDING",
-    "actual_score": null,
-    "actual_outcome": null,
-    "is_outcome_correct": null,
-    "is_exact_score_correct": null
+    "status": "RESOLVED",
+    "actual_score": [
+      2,
+      1
+    ],
+    "actual_outcome": "HOME_WIN",
+    "is_outcome_correct": false,
+    "is_exact_score_correct": false
   },
   {
     "fixture_id": 558474,
@@ -26269,6 +26275,32 @@
     "over_2_5_prob": 0.850441058781382,
     "btts_yes_prob": 0.58567702084265,
     "created_at": "2027-01-01T16:35:09.537460+00:00",
+    "status": "PENDING",
+    "actual_score": null,
+    "actual_outcome": null,
+    "is_outcome_correct": null,
+    "is_exact_score_correct": null
+  },
+  {
+    "fixture_id": 564803,
+    "competition": "La Liga",
+    "competition_code": "PD",
+    "home_name": "Real Betis Balompi\u00e9",
+    "away_name": "Deportivo Alav\u00e9s",
+    "utc_date": "2027-01-04T20:00:00Z",
+    "predicted_pick": "HOME_WIN",
+    "pick_name": "Real Betis Win",
+    "pick_prob": 0.4508113500213906,
+    "confidence_level": "Medium",
+    "stake_units": "2/3 Units",
+    "fair_odds": 2.22,
+    "predicted_score": [
+      1,
+      0
+    ],
+    "over_2_5_prob": 0.3358773187380777,
+    "btts_yes_prob": 0.40650835029596566,
+    "created_at": "2027-01-02T15:15:29.296362+00:00",
     "status": "PENDING",
     "actual_score": null,
     "actual_outcome": null,
